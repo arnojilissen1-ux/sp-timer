@@ -1,0 +1,11 @@
+SERVICE PISTOL TIMER - PWA
+
+1. Pak dit ZIP-bestand uit.
+2. Upload alle vijf webbestanden samen naar dezelfde map op een HTTPS-website (bijvoorbeeld GitHub Pages).
+3. Open de HTTPS-link op de Samsung in Chrome.
+4. Chrome-menu (drie puntjes) > App installeren / Toevoegen aan startscherm.
+5. Open de app eenmaal met internet om de offlinebestanden op te slaan.
+
+Het ZIP-bestand zelf is niet rechtstreeks installeerbaar als Android-app.
+De eerste keer moeten internet en HTTPS beschikbaar zijn.
+Test geluid, trillingen en timing op het toestel voordat je de timer op de baan gebruikt.
